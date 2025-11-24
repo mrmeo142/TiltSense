@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"tiltsense\startup_stm32f103xb.o"
+"tiltsense\main.o"
+"tiltsense\stm32f1xx_it.o"
+"tiltsense\stm32f1xx_hal_msp.o"
+"tiltsense\stm32f1xx_hal_gpio_ex.o"
+"tiltsense\stm32f1xx_hal_i2c.o"
+"tiltsense\stm32f1xx_hal.o"
+"tiltsense\stm32f1xx_hal_rcc.o"
+"tiltsense\stm32f1xx_hal_rcc_ex.o"
+"tiltsense\stm32f1xx_hal_gpio.o"
+"tiltsense\stm32f1xx_hal_dma.o"
+"tiltsense\stm32f1xx_hal_cortex.o"
+"tiltsense\stm32f1xx_hal_pwr.o"
+"tiltsense\stm32f1xx_hal_flash.o"
+"tiltsense\stm32f1xx_hal_flash_ex.o"
+"tiltsense\stm32f1xx_hal_exti.o"
+"tiltsense\stm32f1xx_hal_spi.o"
+"tiltsense\stm32f1xx_hal_tim.o"
+"tiltsense\stm32f1xx_hal_tim_ex.o"
+"tiltsense\system_stm32f1xx.o"
+"tiltsense\mpu6050.o"
+"tiltsense\oled1315.o"
+--strict --scatter "TiltSense\TiltSense.sct"
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "TiltSense.map" -o TiltSense\TiltSense.axf
